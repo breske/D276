@@ -1,0 +1,27 @@
+body {
+	font-family: Cortana, sans-serif;
+	color: #274c77;
+	background-color: #a3cef1;
+}
+ 
+main {
+	margin-left: 10px; 
+	padding-left: 20px;
+	padding-top: 1px;
+	padding-bottom: 20px;
+	background-color: #6096ba;
+	color: #e7ecef;
+	width: 60%;
+}
+
+table, th, td {
+	border-collapse: collapse;
+	border: 3px solid #274c77;
+	padding: 5px 10px;
+	text-align: left;
+} 
+ 
+ 8b8c89
+ e7ecef
+ 274c77
+ a3cef1
